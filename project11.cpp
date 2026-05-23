@@ -135,6 +135,6 @@ void encryption_demo()
 }
 int osd()
 {
-    printf("xiufubug,");
+    printf("xiufubug,kaifawanbi");
     
 }
