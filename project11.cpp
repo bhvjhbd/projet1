@@ -133,4 +133,7 @@ void encryption_demo()
     decode(msg, key);
     printf("解密后的信息:\n%s\n", msg);
 }
-sklflsk
+int osd()
+{
+
+}
